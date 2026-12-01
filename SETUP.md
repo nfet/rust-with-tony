@@ -77,6 +77,11 @@ Rust is installed.
 
 - **You used a terminal opened before the install.** Close it, open a
   new one, and try again. This is the most common one.
+  On macOS or Linux you can also fix the current terminal, as the
+  installer's last message says:
+  ```sh
+  . "$HOME/.cargo/env"
+  ```
 - **Still not found?** Check that Rust's folder is on your PATH:
   - macOS and Linux: `echo $PATH` should include `.cargo/bin`.
   - Windows: `echo %PATH%` (Command Prompt) or `echo $env:Path`
@@ -91,6 +96,8 @@ RustRover is JetBrains' editor for Rust. It's free for non-commercial
 use, which is the default when you install it.
 
 1. Download it from <https://www.jetbrains.com/rust/>.
+   Or install it with the [JetBrains Toolbox App](https://www.jetbrains.com/toolbox-app/)
+   (macOS, Windows, Linux), which also keeps RustRover up to date.
 2. Install and open it.
 3. If it was already open while you installed Rust, quit it and open it
    again so it finds Rust.
